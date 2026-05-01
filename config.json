@@ -1,0 +1,15 @@
+{
+  "minimax": {
+    "api_key": "",
+    "base_url": "https://api.minimaxi.com/v1",
+    "model_id": "MiniMax-M2.7"
+  },
+  "database": {
+    "host": "localhost",
+    "port": 3306,
+    "user": "root",
+    "password": "admin",
+    "database": "agent_test"
+  },
+  "default_model": "minimax"
+}
